@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101820">
+  <title>Elite Alto Brasil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">E</span><div><strong>ELITE ALTO BRASIL</strong><small>DOMINE O GRAU</small></div></div>
+      <div class="hud">
+        <div><small>PONTOS</small><b id="score">000000</b></div>
+        <div><small>RECORDE</small><b id="best">000000</b></div>
+        <div><small>VELOCIDADE</small><b id="speed">0 km/h</b></div>
+      </div>
+    </header>
+    <section class="stage-wrap">
+      <canvas id="game" aria-label="Jogo Elite Alto Brasil"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <p class="eyebrow">SIMULADOR 2D DE MANOBRAS</p>
+          <h1>ELITE ALTO<br><span>BRASIL</span></h1>
+          <p class="intro">Acelere, empine e mantenha o equilíbrio para fazer a maior sequência de grau.</p>
+          <button id="startBtn">COMEÇAR A JOGAR</button>
+          <p class="hint">PC: ← → ou A / D para equilibrar · Espaço para acelerar</p>
+        </div>
+      </div>
+      <div class="toast" id="toast"></div>
+    </section>
+    <footer class="controls">
+      <div class="control-group">
+        <span class="control-label">EQUILÍBRIO</span>
+        <button class="touch-btn" data-key="left">◀</button>
+        <button class="touch-btn" data-key="right">▶</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">ACELERAR</span>
+        <button class="touch-btn gas" data-key="gas">ACELERAR</button>
+      </div>
+      <div class="control-group">
+        <span class="control-label">FREIO</span>
+        <button class="touch-btn brake" data-key="brake">FREAR</button>
+      </div>
+    </footer>
+    <p class="disclaimer">Jogo fictício. Faça manobras apenas em ambientes virtuais e pratique pilotagem com segurança.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
